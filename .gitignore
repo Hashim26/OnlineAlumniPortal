@@ -1,0 +1,23 @@
+
+# Java / Maven
+target/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+*.local
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
